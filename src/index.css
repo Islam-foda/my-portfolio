@@ -30,11 +30,29 @@ a {
   color: inherit;
 }
 
+.wa-float {
+  position: fixed;
+  right: 30px;
+  bottom: 50px;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+  text-decoration: none;
+}
+.wa-float:hover {
+  transform: translateY(-5px);
+}
+
 li {
   list-style: none;
 }
-
-
 
 #root {
   font-family: "Roboto", sans-serif;
@@ -166,7 +184,7 @@ header .name .job-title {
   text-transform: capitalize;
 }
 
-.dn-dark{
+.dn-dark {
   color: var(--dark-color);
 }
 
@@ -229,7 +247,7 @@ main {
   background-color: var(--main-bg-color);
 }
 
-.about-dark *{
+.about-dark * {
   color: var(--dark-bg-color) !important;
 }
 
@@ -322,7 +340,7 @@ main {
   background-color: var(--dark-bg-color);
 }
 
-.sec-dark{
+.sec-dark {
   color: var(--dark-color) !important;
 }
 
@@ -443,7 +461,7 @@ main {
   gap: 1em;
 }
 
-.info-dark{
+.info-dark {
   background-color: var(--main-bg-color) !important;
 }
 
@@ -478,16 +496,16 @@ main {
 
 /* Start Skills Style */
 .skills {
-    grid-area: skills;
-    padding: 1.5em;
-    border-bottom: 1px solid var(--dark-bg-color);
-    background-image: url(/assets/main-bg.avif);
-    background-attachment: fixed;
-    background-repeat: no-repeat;
-    background-size: cover;
+  grid-area: skills;
+  padding: 1.5em;
+  border-bottom: 1px solid var(--dark-bg-color);
+  background-image: url(/assets/main-bg.avif);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
-.skills-dark{
+.skills-dark {
   color: var(--dark-bg-color) !important;
 }
 
